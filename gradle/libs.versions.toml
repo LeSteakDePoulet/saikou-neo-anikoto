@@ -1,7 +1,7 @@
 [versions]
 agp = "9.5.3"
-# The app provides the standard library and the extension API at runtime. 2.2.0 matches the API's own Kotlin level.
-kotlin = "2.2.0"
+# The app provides the standard library and the extension API at runtime. Kotlin 2.2 matches the API's own Kotlin level.
+kotlin = "2.2.21"
 coroutines = "1.11.0"
 
 [libraries]
