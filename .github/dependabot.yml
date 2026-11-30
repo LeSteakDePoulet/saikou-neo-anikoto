@@ -1,0 +1,44 @@
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+      time: "09:00"
+      timezone: Europe/London
+    open-pull-requests-limit: 3
+    commit-message:
+      prefix: build
+      include: scope
+    groups:
+      actions-compatible-updates:
+        update-types:
+          - minor
+          - patch
+  - package-ecosystem: gradle
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+      time: "09:00"
+      timezone: Europe/London
+    open-pull-requests-limit: 5
+    commit-message:
+      prefix: build
+      include: scope
+    ignore:
+      # The app provides Kotlin at runtime, so the template stays on the API's Kotlin level.
+      - dependency-name: org.jetbrains.kotlin:*
+        update-types:
+          - version-update:semver-major
+          - version-update:semver-minor
+      # Move to a newer Gradle on purpose, once the app has.
+      - dependency-name: gradle-wrapper
+        update-types:
+          - version-update:semver-major
+          - version-update:semver-minor
+    groups:
+      gradle-patch-updates:
+        update-types:
+          - patch
