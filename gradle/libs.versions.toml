@@ -4,7 +4,7 @@ agp = "9.5.3"
 kotlin = "2.2.21"
 coroutines = "1.11.0"
 jsoup = "1.19.1"
-kotlinx-serialization-json = "1.8.1"
+kotlinx-serialization-json = "1.13.0"
 
 [libraries]
 jsoup = { module = "org.jsoup:jsoup", version.ref = "jsoup" }
