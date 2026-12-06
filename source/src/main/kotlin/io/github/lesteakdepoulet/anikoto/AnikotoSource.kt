@@ -128,9 +128,15 @@ class AnikotoSource : SourceExtension {
         var bestFallback: String? = null
         for (item in items) {
             val a = item.selectFirst("a.name") ?: continue
-            val href = a.attr("href").substringBefore("?")
+            val href = a.attr("href").substringBefore("?").trim()
             if (href.isBlank()) continue
-            val path = EP_URL_SUFFIX_REGEX.replace(href, "")
+            val rawPath = if (href.startsWith("http", ignoreCase = true)) {
+                runCatching { URI(href).path }.getOrNull().orEmpty()
+            } else {
+                href
+            }
+            if (rawPath.isBlank()) continue
+            val path = EP_URL_SUFFIX_REGEX.replace(rawPath, "")
             if (bestFallback == null) bestFallback = path
 
             val en = normalizeTitle(a.text())

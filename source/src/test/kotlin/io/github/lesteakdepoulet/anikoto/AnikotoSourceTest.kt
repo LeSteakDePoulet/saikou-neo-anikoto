@@ -82,7 +82,7 @@ class AnikotoSourceTest {
         val searchHtml = """
             <div class="ani items">
               <div class="item">
-                <a class="name" href="/watch/sample-show-123/ep-1" data-jp="Sample Show">Sample Show</a>
+                <a class="name d-title" href="https://anikototv.bz/watch/sample-show-123/ep-1" data-jp="Sample Show">Sample Show</a>
               </div>
             </div>
         """.trimIndent()
