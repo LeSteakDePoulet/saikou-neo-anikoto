@@ -3,7 +3,7 @@ agp = "9.5.3"
 # The app provides the standard library and the extension API at runtime. Kotlin 2.2 matches the API's own Kotlin level.
 kotlin = "2.2.21"
 coroutines = "1.11.0"
-jsoup = "1.19.1"
+jsoup = "1.24.1"
 kotlinx-serialization-json = "1.8.1"
 
 [libraries]
