@@ -116,6 +116,9 @@ dependencies {
     compileOnly("io.github.kemurixd:saikou-neo-extension-api:$apiVersion")
     compileOnly(libs.kotlin.stdlib)
 
+    implementation(libs.jsoup)
+    implementation(libs.kotlinx.serialization.json)
+
     testImplementation("io.github.kemurixd:saikou-neo-extension-api:$apiVersion")
     testImplementation(libs.kotlin.stdlib)
     testImplementation(libs.kotlin.test.junit)

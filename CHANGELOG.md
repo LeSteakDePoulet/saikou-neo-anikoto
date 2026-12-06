@@ -6,4 +6,4 @@ app.
 
 ## 1.0.0
 
-- First release.
+- Initial Anikoto source adapted from Yuzono's Anikoto extension.

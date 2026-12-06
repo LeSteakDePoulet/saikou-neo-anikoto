@@ -3,8 +3,12 @@ agp = "9.5.3"
 # The app provides the standard library and the extension API at runtime. Kotlin 2.2 matches the API's own Kotlin level.
 kotlin = "2.2.21"
 coroutines = "1.11.0"
+jsoup = "1.19.1"
+kotlinx-serialization-json = "1.8.1"
 
 [libraries]
+jsoup = { module = "org.jsoup:jsoup", version.ref = "jsoup" }
+kotlinx-serialization-json = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version.ref = "kotlinx-serialization-json" }
 kotlin-stdlib = { module = "org.jetbrains.kotlin:kotlin-stdlib", version.ref = "kotlin" }
 kotlin-test-junit = { module = "org.jetbrains.kotlin:kotlin-test-junit", version.ref = "kotlin" }
 kotlinx-coroutines-test = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-test", version.ref = "coroutines" }
